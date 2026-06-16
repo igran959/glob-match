@@ -1,0 +1,12 @@
+[package]
+name = "glob-match"
+version = "0.1.0"
+edition = "2021"
+authors = ["A. Lange"]
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "gmatch"
+path = "src/lib.rs"
